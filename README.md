@@ -25,4 +25,4 @@ El mayor reto consistió en garantizar que el programa no colapsara ante datos i
 ## Ejecución del programa
 ```bash
 python calculadora_imc.py
-'''
+''' 
