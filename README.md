@@ -16,5 +16,13 @@ El script está construido con un fuerte enfoque en **robustez y validación de 
 3. Navega hasta el directorio donde guardaste el archivo.
 4. Ejecuta el siguiente comando:
 
+## Reflexión personal
+
+El desarrollo de la actividad "Calculadora IMC" me permitió entender la creación de programas estructurados en Python. Aprendí a aplicar conceptos clave como la definición de funciones, la validación de entrada de datos con ciclos `while` y el formateo de salidas mediante `f-strings`.
+
+El mayor reto consistió en garantizar que el programa no colapsara ante datos inválidos (como letras o valores negativos), lo cual resolví mediante bloques `try-except`. Esta práctica me permitió entender la importancia de crear código robusto enfocado en la experiencia del usuario.
+
+## Ejecución del programa
 ```bash
 python calculadora_imc.py
+'''
